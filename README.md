@@ -28,7 +28,8 @@ I build practical full-stack systems across web, mobile, backend APIs, dashboard
 
 - Full-stack development with React, Next.js, React Native, Django, ASP.NET Core, and Node.js
 - Mobile development with Expo and React Native
-- Backend APIs with Django REST Framework, Spring Boot, and Node.js
+- Backend APIs with Django REST Framework, FastAPI, Flask, Spring Boot, and Node.js
+- Agentic AI and RAG systems with LangGraph, LangChain, ChromaDB, local LLMs (Ollama), and Gemini
 - AI-focused projects involving computer vision, NLP, TTS, and ML integrations
 - Experience building inventory, service, dashboard, automation, and analysis systems
 
@@ -61,21 +62,48 @@ I build practical full-stack systems across web, mobile, backend APIs, dashboard
 ![EF Core](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=nuget&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![DRF](https://img.shields.io/badge/Django%20REST-ff1709?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### AI, LLM and RAG
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
 ### DevOps and Deployment
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 ---
 
 ## Featured Projects
+
+### Job Application Assistant - Agentic RAG Career Copilot
+
+Multi-agent job application assistant built with LangGraph and RAG that runs fully locally with Ollama or with the Gemini API.
+
+- 7 agents (CV Critic, Job Analyst, Matcher, Writer, Verifier, Career Coach, Router) orchestrated with LangGraph
+- Career memory in ChromaDB over CVs, cover letters, transcripts and GitHub repositories, with hybrid semantic + keyword search
+- No hallucinated claims: every match must quote its source verbatim, and a writer-verifier loop checks each generated CV line and cover letter sentence
+- Tailored CV (HTML/PDF), cover letter, interview prep and an application tracker; Streamlit UI, FastAPI and CLI
+- Chrome/Edge extension that sends LinkedIn, Indeed and Glassdoor postings to the local app in one click
+- Rule-based date and requirement parsing for small local models; 100+ pytest tests that run without an LLM
+
+[Repository](https://github.com/Farukckr/job-application-assistant)
 
 ### BorsaAnaliz - Stock Analysis & Virtual Portfolio Platform
 
@@ -137,5 +165,6 @@ Developed a barcode-based stock and inventory management system with Python, Tki
 
 - Production-ready ASP.NET Core, Django, and DRF backends
 - React, Next.js, and React Native applications
+- Agentic AI: LangGraph multi-agent workflows, RAG, and source-grounded, verifiable LLM output
 - AI-assisted automation and computer vision projects
 - Clean system design, testing, and maintainable codebases
